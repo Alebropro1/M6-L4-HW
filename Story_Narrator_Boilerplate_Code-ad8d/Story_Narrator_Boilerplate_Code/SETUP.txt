@@ -1,0 +1,32 @@
+STORY NARRATOR (Codingal AI Expert, Module 6 Lesson 4) - your starter
+
+What is in this folder
+  story_narrator.py     the program you finish today (TODO 1 to TODO 4)
+  my_story.txt          a short test story (5 sentences); change it or write your own
+  requirements.txt      the packages, for installing by hand if you want to
+
+How to run it
+  1. Unzip the whole folder. Open a terminal inside it.
+  2. Run:  python story_narrator.py --file my_story.txt --test
+     The first run installs numpy, onnxruntime, soundfile, sounddevice, phonemizer and espeakng-loader by itself, then
+     downloads the voice model (Kitten TTS micro 0.8, 36 MB) into a new "models" folder. Internet is needed once;
+     after that it works offline. By hand the packages are:  python -m pip install -r requirements.txt
+  3. --test prints what the AI does and saves audiobook_luna.wav with no questions and no sound. Open the file to listen.
+  4. Without --test it asks for a voice (Bella, Jasper, Luna, Bruno, Rosie, Hugo, Kiki or Leo) and a speed (slow,
+     normal or fast), reads the story and plays it through your speakers. Leave out --file to type your own story
+     (press Enter on an empty line when you finish).
+  5. Stop: Ctrl+C in the terminal. Errors appear in the terminal.
+
+Activity steps
+  Step 1  Meet the model (3 min): run the starter with --file my_story.txt --test and read the (given) notes A to G.
+          How many voices are there? How many numbers a second does the voice make? How many numbers describe one voice?
+          What does the audiobook hold before you write anything?
+  Step 2  TODO 1 (3 min): turn letters into speech sounds (phonemes).
+  Step 3  TODO 2 (3 min): turn speech sounds into numbers (tokens).
+  Step 4  TODO 3 (4 min): run Kitten TTS with a voice and a speed.
+  Step 5  TODO 4 (2 min): read the story sentence by sentence, with a breath after each.
+  Step 6  Listen and test (2 min): two voices, slow and fast, one sentence of your own; find one word it says wrongly.
+          Keep your audiobook_<voice>.wav to share.
+
+Licences: phonemizer and espeak-ng (the part that knows how English words sound) are GPL-3.0 programs that pip installs
+on your computer; they are not inside this zip. The Kitten TTS micro 0.8 model is Apache-2.0 (its licence comes with it).

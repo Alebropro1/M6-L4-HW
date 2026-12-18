@@ -1,0 +1,2 @@
+kitten-tts-micro: KittenML Kitten TTS micro 0.8 (https://huggingface.co/KittenML/kitten-tts-micro-0.8, https://github.com/KittenML/KittenTTS)
+Licence: Apache-2.0 (model card and repository). Unchanged files. Run with onnxruntime; text to phonemes with phonemizer + espeak-ng (GPL-3.0, installed by pip as separate libraries).
